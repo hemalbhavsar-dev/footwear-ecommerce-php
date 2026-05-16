@@ -1,0 +1,42 @@
+(1)Skechers-girl1 to 5:
+
+name: Microspec Advance
+price: 2,999
+size: 4-8 year old (2)
+
+
+(2)Skechers-boys1 to 5:
+
+name: Sport court 92
+price: 3,999
+size: 4-8 year old (2)
+
+(3)Skechers-girl(1)1 to 5:
+
+name: UNO GEN1 - SHIMMER AWAY
+price: 5,499
+size: 4-8 year old (2)
+
+(3)Skechers-girlcol1 to 5:
+
+name: UNO GEN1 - SHIMMER AWAY
+price: 2,499
+size: 4-8 year old (2)
+
+(5)redtape(1)1 to 6:
+
+name: Red Tape Lifestyle Casual Shoes
+price: 2,149
+size: 6-10
+
+(5)bata1 to 6:
+
+name: Bata comfit beige casual mule slippers for women
+price: 2,499
+size: 3-10
+
+(5)bata1 to 6:
+
+name: Bata red label black textured leather formal oxford-style shoes for men
+price: 2,499
+size: 6-9

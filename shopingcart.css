@@ -1,0 +1,371 @@
+body {
+    padding: 20px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+}
+
+/* Navbar Styling */
+.navbar {
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #000000;
+    color: white;
+    height: 30px;
+}
+
+.logo {
+    font-size: 1.6em;
+    font-weight: 400;
+    font-family: 'Red Rose', serif;
+
+}
+    .nav-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+        margin-left: -28px;
+    }
+
+    .nav-links li {
+        font-size: large;
+        position: relative;
+        margin-left: 10px;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 350;
+        font-size: 0.8em;
+        color: #ffffff;
+        padding: 8px 12px;
+        display: inline-block;
+    }
+    .nav-links a:hover {
+        color: #758d71;
+    }
+
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    }
+    
+    /* Dropdown menu (Categories) */
+    .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #fff;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        min-width: 180px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        z-index: 999;
+    }
+    
+    /* Show category dropdown when hovering over "CATEGORIES" */
+    .dropdown:hover > .dropdown-menu {
+        display: block;
+    }
+    
+    /* Submenu (Product Types) */
+    .dropdown-submenu {
+        position: relative;
+    }
+    
+    /* Initially hide product type submenus */
+    .dropdown-submenu .dropdown-menu {
+        display: none;
+        position: absolute;
+        top: 0;
+        left: 100%; /* Keep it at a fixed position relative to the parent */
+        margin-top: 0;
+        min-width: 150px;
+        background: #fff;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+    }
+    
+    /* Show product type submenu ONLY when hovering over a category */
+    .dropdown-submenu:hover > .dropdown-menu {
+        display: block;
+    }
+    
+    /* Link styles */
+    .dropdown-menu li {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .dropdown-menu li:last-child {
+        border-bottom: none;
+    }
+    
+    .dropdown-menu a {
+        text-decoration: none;
+        color: #333;
+        display: block;
+        padding: 8px 12px;
+    }
+    
+    .dropdown-menu a:hover {
+        background: #f5f5f5;
+    }
+    
+
+.icons .icon img {
+    position: relative;
+    width: 30px;
+    height: 28px;
+    margin-left: 15px;
+}
+.cartnumber{
+    position: absolute;
+    margin-left: 90px;
+    margin-top: -25px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 12px;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    display: none; /* Initially hidden */
+}
+* Cart Container */
+.cart-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.empty {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Poppins";
+    background: rgb(233, 165, 49);
+    height: 40px;
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 100px;
+}
+
+/* Cart Items */
+.cart-item {
+    display: flex;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    width: fit-content;
+}
+
+.cart-item img {
+    width: 200px;
+    height: 200px;
+    margin-top:-85px ;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 30px;
+}
+
+.cart-item {
+    flex-grow: 1;
+}
+
+.cart-item h2 {
+    margin: 0 0 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 1.2em;
+}
+
+.item-details p {
+    margin: 5 0 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+.hidden {
+    display: none;
+}
+
+.item-quantity {
+    width: 60px;
+    padding: 5px;
+    
+    margin-right: 10px;
+}
+/* Label for Quantity */
+label[for^="quantity-"] {
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Montserrat', sans-serif;
+    margin-right: 10px;
+    color: #333;
+}
+
+/* Input field for Quantity */
+input[type="number"] {
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+    margin: 5px 0;
+}
+
+/* Styling for input on focus */
+input[type="number"]:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Hover effect for input */
+input[type="number"]:hover {
+    border-color: #007bff;
+}
+
+.remove-btn {
+    background-color: #000000;
+    font-family: 'Poppins';
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.remove-btn:hover {
+    background-color: #cc0000;
+    color: white;
+}
+/* Cart Buttons */
+.cart-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cart-buttons button {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#checkout-btn {
+    background-color: #1cac23;
+    font-family: 'Poppins';
+    color: white;
+}
+
+#checkout-btn:hover {
+    background-color: #218838;
+}
+
+#continue-shopping-btn {
+    background-color: #f0f0f0; /* You can change this to a different color */
+    font-family: 'Poppins';
+    color: rgb(0, 0, 0);
+}
+
+#continue-shopping-btn:hover {
+    color: white;
+    background-color: #000000;
+}
+
+
+/* Cart Total */
+.cart-total {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-family: 'Poppins';
+}
+/* Cart Total at Top */
+.cart-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 15px 20px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+    width: 1265px;
+    height: 50px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.cart-top h1{
+    text-align: start;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    width: 200px;
+    font-size: 1.4em;
+    font-family: 'Poppins';
+    font-weight: 500;
+}
+.cart-top h2 {
+    margin: 0;
+    font-size: 1.3em;
+    font-weight: 500;
+    margin-left: 900px;
+}
+footer {
+    text-align: center;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: #000000;
+    color: white;
+    margin-top: 200px;
+}
+.ex{
+    justify-content: center;
+    margin-top: 20px;
+    display: inline-flex;
+    gap: 30px;
+}
+.ex a{
+    color: rgb(190, 190, 190);
+    text-decoration: none;
+    text-decoration: underline;
+
+}
+.payment{
+    margin-top: 40px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    height: 35px;
+    width: 100px;
+}

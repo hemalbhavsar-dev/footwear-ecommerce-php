@@ -1,0 +1,173 @@
+body {
+    padding: 20px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+}
+
+.navbar {
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #000000;
+    color: white;
+    height: 30px;
+  }
+  
+  .logo {
+    font-size: 1.6em;
+    font-weight: 400;
+    font-family: 'Red Rose', serif;
+  
+  }
+    .nav-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 20px;
+        margin-left: 210px;
+    }
+  
+    .nav-links li {
+        position: relative;
+    }
+  
+    .nav-links a {
+        text-decoration: none;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 350;
+        font-size: 0.8em;
+        font-size: 0.8em;
+        color: #ffffff;
+        padding: 8px 12px;
+        display: inline-block;
+    }
+    .nav-links a:hover {
+        color: #758d71;
+    }
+    html {
+      scroll-behavior: smooth;
+  }
+  
+  .icons .icon img {
+      position: relative;
+      width: 30px;
+      height: 29px;
+      margin-left: 15px;
+  }
+  .logout-btn {
+      background: red;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+/* Main Content */
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.7rem;
+    margin-bottom: 60px;
+}
+
+/* Orders Table */
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.orders-table th,
+.orders-table td {
+    font-family: 'Montserrat', sans-serif;
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.orders-table th {
+    background-color: #000000;
+    color: white;
+    text-transform: uppercase;
+}
+
+.orders-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Status Colors */
+.orders-table td span {
+    font-weight: bold;
+}
+
+.orders-table td span[style*="orange"] {
+    color: orange;
+}
+
+.orders-table td span[style*="blue"] {
+    color: blue;
+}
+
+.orders-table td span[style*="green"] {
+    color: green;
+}
+
+.orders-table td span[style*="red"] {
+    color: red;
+}
+
+/* Action Buttons */
+.orders-table a,
+.orders-table button {
+    padding: 8px 12px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.orders-table a {
+    background-color: #000000;
+    color: white;
+}
+
+.orders-table a:hover {
+    background-color: #444;
+}
+
+.orders-table button {
+    background-color: black;
+    color: white;
+}
+
+.orders-table button:hover {
+    background-color: #444;
+}
+
+/* Order Status Dropdown */
+.orders-table select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    border-radius: 5px;
+    padding: 15px;
+    background-color: #000000;
+    color: white;
+    margin-top: 200px;
+}
